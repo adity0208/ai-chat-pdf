@@ -1,0 +1,30 @@
+# Node dependencies
+node_modules/
+
+# Local environment variables
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+pnpm-error.log*
+
+# Runtime and build output
+uploads/
+build/
+dist/
+
+# Native runtime binaries and local model artifacts
+lib/ollama/
+lib/*.tar.zst
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

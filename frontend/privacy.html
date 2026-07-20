@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI PDF Chat — Privacy & Terms</title>
+    <style>
+      body { font-family: Inter, system-ui, -apple-system, Arial; background:#071028;color:#e6eef8;padding:40px; }
+      .container{max-width:900px;margin:0 auto;background:rgba(255,255,255,0.02);padding:28px;border-radius:10px}
+      h1{margin-top:0}
+      a{color:#7c3aed}
+      .muted{color:#94a3b8}
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Privacy & Terms</h1>
+      <p class="muted">Last updated: 2026-07-20</p>
+
+      <h2>Privacy-first by design</h2>
+      <p>AI PDF Chat offers a privacy-first experience. You can choose a Private session which processes your document in memory only and does not store your document or its embeddings on disk or in remote vector stores. Uploaded files are removed from the server filesystem immediately after processing.</p>
+
+      <h3>What we do not track</h3>
+      <ul>
+        <li>We do not track user activity across sessions.</li>
+        <li>We do not sell or share your documents or queries to third parties.</li>
+        <li>We do not store content from Private sessions long-term.</li>
+      </ul>
+
+      <h3>When data may be stored</h3>
+      <p>If you disable <strong>Private session</strong> and choose to persist, document chunks and embeddings are stored in a vector store to enable future querying and improved results. Persisted data is retained per the service's retention policy and can be deleted on request by authenticated users (future feature).</p>
+
+      <h3>Security</h3>
+      <p>Transport security (HTTPS) and proper secrets management are required in production. Make sure to run the service over HTTPS and protect API keys used by the backend.</p>
+
+      <h3>Terms of Use</h3>
+      <p>By using this service you agree to act responsibly and not upload content for which you do not have rights. Avoid uploading PII where possible.</p>
+
+      <p class="muted">To return to the app: <a href="/">Open app</a></p>
+    </div>
+  </body>
+</html>
