@@ -42,9 +42,7 @@ PDF → Extract → Chunk → Gemini Embed → Qdrant → Search → TinyLlama �
 - **Generation**: TinyLlama (local, via Ollama)
 - **PDF Processing**: pdf-parse
 
-## 📹 Demo
 
-[Link to your YouTube video]
 
 ## 📝 License
 
